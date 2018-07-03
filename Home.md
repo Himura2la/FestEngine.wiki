@@ -1,1 +1,1 @@
-Welcome to the FestEngine wiki!
+[Сюда, пожалуйста](../Главная)
